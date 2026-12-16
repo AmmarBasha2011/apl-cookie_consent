@@ -1,0 +1,20 @@
+{
+  "name": "cookie_consent",
+  "package": "django-cookie-consent",
+  "version": "1.0.0",
+  "title": "مكتبة cookie_consent للغة APL",
+  "description": "مكتبة cookie_consent للغة APL. كلمات عربية للغة APL تلف حزمة cookie_consent.",
+  "entry": "cookie_consent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-cookie-consent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cookie_consent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cookie_consent"
+}
