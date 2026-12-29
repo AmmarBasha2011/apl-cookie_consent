@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة cookie_consent للغة APL
 
 مكتبة cookie_consent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cookie_consent`.
